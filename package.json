@@ -1,0 +1,25 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "this is my first crud app",
+  "homepage": "https://github.com/Ayushi-Rahane/Node-JS#readme",
+  "bugs": {
+    "url": "https://github.com/Ayushi-Rahane/Node-JS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayushi-Rahane/Node-JS.git"
+  },
+  "license": "ISC",
+  "author": "ayushi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.3"
+  }
+}
